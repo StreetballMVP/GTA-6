@@ -1,0 +1,22 @@
+# Godot
+.godot/
+build/
+*.tmp
+*.translation
+
+# Große Roh-Assets (werden zur Laufzeit nicht gebraucht)
+models/
+*.zip
+*.blend
+*.fbx
+*.obj
+
+# Lokale Android-Dateien
+debug.keystore
+*.apk
+*.aab
+local.properties
+
+# System
+Thumbs.db
+.DS_Store

@@ -1,0 +1,59 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1a0b3d"/>
+      <stop offset="0.45" stop-color="#7a1c8f"/>
+      <stop offset="0.72" stop-color="#ff2d95"/>
+      <stop offset="1" stop-color="#ffb347"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff27a"/>
+      <stop offset="1" stop-color="#ff5e3a"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff4fa3"/>
+      <stop offset="1" stop-color="#0b1e4d"/>
+    </linearGradient>
+    <clipPath id="round"><rect x="16" y="16" width="480" height="480" rx="96"/></clipPath>
+  </defs>
+  <g clip-path="url(#round)">
+    <rect width="512" height="512" fill="url(#sky)"/>
+    <circle cx="256" cy="292" r="118" fill="url(#sun)" opacity="0.95"/>
+    <g stroke="#2a0a3d" stroke-width="7" opacity="0.55">
+      <line x1="120" y1="250" x2="392" y2="250"/>
+      <line x1="120" y1="276" x2="392" y2="276"/>
+      <line x1="120" y1="304" x2="392" y2="304"/>
+      <line x1="120" y1="334" x2="392" y2="334"/>
+    </g>
+    <rect y="352" width="512" height="160" fill="url(#sea)"/>
+    <g fill="#12071f">
+      <rect x="44" y="300" width="42" height="96"/>
+      <rect x="96" y="262" width="34" height="134"/>
+      <rect x="140" y="318" width="52" height="78"/>
+      <rect x="330" y="286" width="40" height="110"/>
+      <rect x="380" y="244" width="34" height="152"/>
+      <rect x="424" y="310" width="48" height="86"/>
+    </g>
+    <g fill="#ffd166" opacity="0.9">
+      <rect x="50" y="312" width="6" height="6"/><rect x="64" y="312" width="6" height="6"/>
+      <rect x="102" y="278" width="6" height="6"/><rect x="116" y="300" width="6" height="6"/>
+      <rect x="338" y="300" width="6" height="6"/><rect x="352" y="322" width="6" height="6"/>
+      <rect x="388" y="260" width="6" height="6"/><rect x="432" y="326" width="6" height="6"/>
+    </g>
+    <g stroke="#08040f" stroke-width="12" fill="none" stroke-linecap="round">
+      <path d="M78 430 C74 380 58 350 44 330"/>
+      <path d="M78 430 C82 386 96 356 112 336"/>
+      <path d="M78 430 C78 392 78 362 76 344"/>
+    </g>
+    <g fill="#0a0512">
+      <path d="M44 330 q-26 -12 -40 2 q22 -2 34 8 q10 -4 6 -10z"/>
+      <path d="M112 336 q28 -14 42 0 q-24 -2 -36 8 q-10 -3 -6 -8z"/>
+      <path d="M76 344 q-22 -16 -38 -6 q20 2 30 12 q8 -1 8 -6z"/>
+    </g>
+    <path d="M0 452 L512 452 L512 512 L0 512 Z" fill="#0b0714"/>
+    <path d="M60 470 L452 470 L440 486 L72 486 Z" fill="#231436"/>
+    <path d="M140 474 L360 474" stroke="#ff2d95" stroke-width="5" opacity="0.85"/>
+  </g>
+  <rect x="16" y="16" width="480" height="480" rx="96" fill="none" stroke="#0a0512" stroke-width="18"/>
+  <rect x="28" y="28" width="456" height="456" rx="84" fill="none" stroke="#ffd166" stroke-width="2" opacity="0.5"/>
+</svg>

@@ -1,0 +1,78 @@
+; Engine configuration — GTA VI: Vice Horizon
+; Godot 4.4 / GL Compatibility / Samsung Galaxy A05s
+config_version=5
+
+[application]
+
+config/name="GTA VI: Vice Horizon"
+config/description="Open-World-Action-Slice im Vice-City-Stil. Fan-Projekt, kein offizielles GTA."
+config/version="1.0.0"
+run/main_scene="res://scenes/main_menu.tscn"
+config/features=PackedStringArray("4.4", "GL Compatibility")
+config/icon="res://art/icon_512.png"
+boot_splash/image="res://art/splash.png"
+boot_splash/bg_color=Color(0.04, 0.02, 0.07, 1)
+boot_splash/fullsize=true
+boot_splash/use_filter=true
+
+[autoload]
+
+GameState="*res://scripts/autoload/game_state.gd"
+WorldClock="*res://scripts/autoload/world_clock.gd"
+ModelLibrary="*res://scripts/autoload/model_library.gd"
+Sfx="*res://scripts/autoload/sfx.gd"
+PoliceSystem="*res://scripts/autoload/police_system.gd"
+StoryDirector="*res://scripts/autoload/story_director.gd"
+SceneRouter="*res://scripts/autoload/scene_router.gd"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/size/window_width_override=1280
+window/size/window_height_override=720
+window/handheld/orientation=4
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/vsync/vsync_mode=1
+
+[input_devices]
+
+pointing/emulate_touch_from_mouse=true
+pointing/emulate_mouse_from_touch=true
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/default_filters/use_nearest_mipmap_filter=false
+anti_aliasing/quality/msaa_3d=0
+anti_aliasing/quality/screen_space_aa=0
+scaling_3d/mode=0
+scaling_3d/scale=0.72
+environment/defaults/default_clear_color=Color(0.05, 0.03, 0.09, 1)
+lights_and_shadows/directional_shadow/size=2048
+lights_and_shadows/directional_shadow/soft_shadow_filter_quality=0
+limits/opengl/max_lights_per_object=6
+occlusion_culling/use_occlusion_culling=false
+
+[physics]
+
+common/physics_ticks_per_second=60
+3d/default_gravity=12.0
+common/max_physics_steps_per_frame=4
+
+[audio]
+
+buses/default_bus_layout=""
+
+[layer_names]
+
+3d_physics/layer_1="world"
+3d_physics/layer_2="player"
+3d_physics/layer_3="vehicle"
+3d_physics/layer_4="npc"
+3d_physics/layer_5="props"
+3d_physics/layer_6="water"
+3d_physics/layer_7="trigger"
+3d_physics/layer_8="bullet"
